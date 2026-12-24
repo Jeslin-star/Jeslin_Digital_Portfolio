@@ -136,7 +136,7 @@ Jeslin_Portfolio/
 │
 ├── assets
 │   ├── photo.jpeg
-│   ├── certificates - awards
+│   ├── certificates - award
 │       ├── award.png
 │       ├── certificate 2.jpeg
 │       ├── certificate.png
