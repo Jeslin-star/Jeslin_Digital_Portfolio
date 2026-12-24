@@ -134,6 +134,13 @@ The contact section provides access to my professional communication channels:
 ```text
 Jeslin_Portfolio/
 │
+├── assets
+│   ├── photo.jpeg
+│   ├── certificates - awards
+│       ├── award.png
+│       ├── certificate 2.jpeg
+│       ├── certificate.png
+│       ├── certificate1.jpg
 ├── index.html
 │
 ├── style.css
