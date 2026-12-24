@@ -156,7 +156,7 @@ Follow these instructions to run the portfolio website locally.
 **Step 1: Clone the Repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/USERNAME/REPOSITORY.git
 ```
 
 **Step 2: Open the Project Folder**
@@ -228,9 +228,9 @@ Location: Tiruvallur, Tamil Nadu, India.
 
 **Career Interest:** Software Development
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: YOUR_LINKEDIN_PROFILE
-- Email: YOUR_EMAIL
+- GitHub: https://github.com/USERNAME
+- LinkedIn: LINKEDIN_PROFILE
+- Email: EMAIL_ID
 
 ---
 
