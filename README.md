@@ -38,15 +38,20 @@ It is designed with a clean interface, modern typography, professional color com
 
 ### 1. Home
 Introduces my professional profile with my name, career interest, welcome message, and navigation links.
+<img width="1890" height="852" alt="Screenshot 2026-12-25 011253" src="https://github.com/user-attachments/assets/404307c7-7efc-4173-896a-5c9b2e21d223" />
 
 ### 2. About Me
 Provides information about my academic background, interests, career objective, and personal details.
+<img width="1888" height="916" alt="Screenshot 2026-12-25 011343" src="https://github.com/user-attachments/assets/bed63ee6-08d9-42e9-86d4-2186e7bcd2de" />
 
 ### 3. Education
 Displays my Bachelor of Computer Applications degree and college information.
+<img width="1891" height="920" alt="Screenshot 2026-12-25 011412" src="https://github.com/user-attachments/assets/76170e1b-6f44-46fd-9561-e588428f879b" />
 
 ### 4. Technical Skills
 Showcases my technical knowledge in:
+<img width="1891" height="912" alt="Screenshot 2026-12-25 011449" src="https://github.com/user-attachments/assets/bc262379-5cee-463a-b274-069b89fdcb89" />
+<img width="1891" height="917" alt="Screenshot 2026-12-25 011533" src="https://github.com/user-attachments/assets/b6d0eece-d5e0-4ee0-a2e7-eb035d34e807" />
 
 - HTML5
 - CSS3
@@ -59,12 +64,10 @@ Showcases my technical knowledge in:
 - Git & GitHub
 - Postman
 
-### 5. Projects
+### 5. Professional Skills
+<img width="1894" height="912" alt="Screenshot 2026-12-25 011612" src="https://github.com/user-attachments/assets/def27144-0c44-490b-9c65-27ce814975c4" />
 
-**RediFind Me**
-An authorized Android security assessment system designed to support structured security checks and identify potential security concerns.
-
-Technologies: Python, FastAPI, SQLite.
+### 6. Projects
 
 **Medicine Reminder System**
 A medicine management application that allows users to manage medicine schedules, monitor reminders, and track medicine status.
@@ -86,13 +89,24 @@ A task management application that allows users to create, update, delete, and m
 
 Technologies: Node.js, Express.js, MongoDB, Mongoose.
 
-### 6. Certifications & Achievements
+<img width="1891" height="917" alt="Screenshot 2026-12-25 011645" src="https://github.com/user-attachments/assets/260980e7-1f7c-4c2a-bbdb-ff537510c36d" />
+<img width="1892" height="918" alt="Screenshot 2026-12-25 011715" src="https://github.com/user-attachments/assets/f632c044-3d21-4549-927d-1a758dcb29c4" />
+
+
+### 7. Certifications & Achievements
 
 - ThunderCipher Cybersecurity Labs – Practical cybersecurity learning.
 - Best Cybersecurity Paper Award – 2026.
 - Best Presenter Award – 2026.
 
-### 7. Contact Me
+<img width="1891" height="922" alt="Screenshot 2026-12-25 011807" src="https://github.com/user-attachments/assets/e8f5858f-7ef9-4107-a243-49808e6a72cd" />
+<img width="1894" height="918" alt="Screenshot 2026-12-25 011842" src="https://github.com/user-attachments/assets/07a52e62-e963-40ba-a0b2-c58d5667164b" />
+
+### 8. My Interest
+<img width="1889" height="914" alt="Screenshot 2026-12-25 011914" src="https://github.com/user-attachments/assets/de69b2fc-9502-46af-9c35-96c74bd9eb76" />
+
+
+### 9. Contact Me
 
 The contact section provides access to my professional communication channels:
 
@@ -100,6 +114,10 @@ The contact section provides access to my professional communication channels:
 - GitHub
 - LinkedIn
 - Location: Tiruvallur, Tamil Nadu, India.
+
+<img width="1889" height="916" alt="Screenshot 2026-12-25 011940" src="https://github.com/user-attachments/assets/e6e74e6f-2619-41e7-a97b-8efc1842a603" />
+<img width="1890" height="918" alt="Screenshot 2026-12-25 012010" src="https://github.com/user-attachments/assets/33b5ce7a-f48d-461f-8051-0fabc704a1e1" />
+
 
 ## Technologies Used
 
